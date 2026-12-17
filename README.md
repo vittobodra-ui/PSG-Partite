@@ -3,7 +3,7 @@
 App web per calcolare il carico MD e analizzare le partite di calcio dal video (per esempio quello di una XbotGo Chameleon).
 
 - **Analizza partita**: dal video trova i giocatori, li divide per maglia e li mette sul campo visto dall'alto.
-- **Campo**: campo a 11 o ridotto con linee personalizzate; la camera può ruotare e zoomare, le misure del campo ridotto si stimano dalla porta.
+- **Campo**: trovato da solo dalle linee bianche, a 11 o ridotto, anche se la camera ruota e zooma. Se non è sicuro chiede qualche punto.
 - **Azioni fluide**: segue i giocatori più volte al secondo e mostra video e campo sincronizzati.
 - **Carico MD**: minuti × RPE, riferimento di gara per ogni giocatore, percentuale di ogni allenamento.
 - **Diagrammi**: posizioni medie con e senza palla, distanze tra i reparti, rete dei passaggi, movimenti, zone del singolo giocatore.
